@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pandas
+numpy
+scikit-learn
+python-dotenv
+passlib[bcrypt]
+python-jose[cryptography]
+streamlit
+joblib
+scipy

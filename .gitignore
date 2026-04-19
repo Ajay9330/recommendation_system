@@ -1,0 +1,31 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ML Artifacts & Data
+backend/app/ml/artifacts/
+data/raw/*.csv
+recommendation.db
+*.joblib
+
+# Temporary Scripts
+test_svd.py
+test_knn_pop.py
+
+# Environment Variables
+.env
+.env.local
+
+# OS Files
+.DS_Store
+Thumbs.db
